@@ -37,7 +37,7 @@ import {
   getSingleBanner,
   updateBanner,
 } from "../AdminController/Banner.js";
-import { createPlan, deletePlan, planList, updatePlan } from "../AdminController/plan.js";
+import { createPlan, deletePlan, planList, updatePlan } from "../AdminController/Plan.js";
 
 const router = express.Router();
 
